@@ -84,7 +84,7 @@ export default async function RecipesPage({
                         aria-hidden="true"
                       />
                     ) : null}
-                    <span className="recipe-time">{recipe.time}</span>
+                    {recipe.time ? <span className="recipe-time">{recipe.time}</span> : null}
                   </div>
                   <div className="recipe-body">
                     <p className="recipe-kicker">{recipe.label}</p>
