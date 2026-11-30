@@ -60,7 +60,7 @@ export default async function RecipePage({ params }: RecipePageProps) {
                 className={`recipe-illustration recipe-detail-symbol ${recipe.tone}`}
               >
                 <span aria-hidden="true">{recipe.symbol}</span>
-                {recipe.time ? <small>{recipe.time}</small> : null}
+                {recipe.slug !== "meat-sauce" && recipe.time ? <small>{recipe.time}</small> : null}
               </div>
               <div>
                 <nav aria-label="パンくずリスト" className="breadcrumb">
