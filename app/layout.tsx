@@ -13,7 +13,7 @@ import "./storybook-world.css";
 const socialTitle = "すこやか食堂｜あたたかいごはんと、安心できる居場所";
 const socialDescription =
   "子どもたちが、あたたかいごはんを食べながら安心して過ごせる地域の居場所です。";
-const socialImage = "/images/brand/sukoyaka-ogp.jpg";
+const socialImage = "https://img.youtube.com/vi/eZLZiTmpS3s/hqdefault.jpg";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -41,8 +41,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: socialImage,
-        width: 1254,
-        height: 1254,
+        width: 480,
+        height: 360,
         alt: "子ども食堂 すこやか食堂",
       },
     ],
