@@ -553,7 +553,7 @@ export const recipes: Recipe[] = [
     safetyNote:
       "すりおろす工程は、大人が行うか付き添い、指を傷つけないように注意してください。薄く伸ばしておくと、使いたい分だけ取り出しやすくなります。",
     status: "published",
-  },,
+  },
   {
     slug: "meat-sauce",
     label: "隠し味は少量のカレー粉",
