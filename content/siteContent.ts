@@ -561,7 +561,7 @@ export const recipes: Recipe[] = [
     description:
       "玉ねぎとにんじんを使った、カレー粉が隠し味のミートソースです。",
     symbol: "🍝",
-    time: "調理時間の記載なし",
+    time: "",
     servings: "2人分",
     tone: "scone",
     cardImage: "/images/recipes/ミートソースレシピ.jpg",
