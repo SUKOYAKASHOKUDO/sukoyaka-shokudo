@@ -2,6 +2,12 @@
 .header { width: 100%; }
 .heroSurface { width: min(100%,1672px); margin-inline: auto; }
 .header, .hero { background: #cbeef2; }
+/* Keep the original sky color inside the artwork width; only the outside gutters are white. */
+@media (min-width: 1672px) {
+  .header, .hero {
+    background: #fff linear-gradient(#cbeef2, #cbeef2) center / 1672px 100% no-repeat;
+  }
+}
 .headerSurface { display: grid; max-width: 1672px; margin-inline: auto; }
 .headerArtwork, .headerContent { grid-area: 1 / 1; min-width: 0; min-height: 0; }
 .headerArtwork { pointer-events: none; padding-top: calc(12.891344% - 1px); background: url("/images/home-rebuild/header-desktop.png") left top / 100% auto no-repeat; }
