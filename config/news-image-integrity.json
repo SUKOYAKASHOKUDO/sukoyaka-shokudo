@@ -72,6 +72,14 @@
       "format": "jpeg",
       "width": 1536,
       "height": 2048
+    },
+    {
+      "path": "/images/news/christmas-party-20261219.webp",
+      "sha256": "410d8f94f8c684194d72ea446dd5e1b2ec2862920de764e103f99ccce6f6770c",
+      "bytes": 385096,
+      "format": "webp",
+      "width": 1216,
+      "height": 1294
     }
   ]
 }

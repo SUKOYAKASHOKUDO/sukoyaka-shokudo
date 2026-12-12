@@ -17,7 +17,8 @@ export async function validateImage(data, expected, contentType) {
   }
   const jpeg = data[0] === 0xff && data[1] === 0xd8;
   const png = data.subarray(0, 8).equals(Buffer.from("89504e470d0a1a0a", "hex"));
-  assert.ok(expected.format === "jpeg" ? jpeg : expected.format === "png" && png, `${expected.path}: file signature mismatch`);
+  const webp = data.subarray(0, 4).toString("ascii") === "RIFF" && data.subarray(8, 12).toString("ascii") === "WEBP";
+  assert.ok(expected.format === "jpeg" ? jpeg : expected.format === "webp" ? webp : expected.format === "png" && png, `${expected.path}: file signature mismatch`);
   const metadata = await sharp(data, { failOn: "warning" }).metadata();
   assert.equal(metadata.format, expected.format, `${expected.path}: decoded format mismatch`);
   assert.equal(metadata.width, expected.width, `${expected.path}: width mismatch`);

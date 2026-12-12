@@ -47,7 +47,8 @@ test("the website announcement is unpinned and articles are newest first", () =>
   ]);
   assert.deepEqual(posts.map((post) => post.slug), originalOrder);
   const publishedSlugs = getPublishedNewsPosts().map((post) => post.slug);
-  assert.equal(publishedSlugs[0], "emilio-donation");
+  assert.equal(publishedSlugs[0], "christmas-party-2026");
+  assert.equal(publishedSlugs[1], "emilio-donation");
   assert.ok(publishedSlugs.indexOf("sapporo-kaisei-interview") > 0);
   assert.ok(publishedSlugs.indexOf("sapporo-kaisei-interview") < publishedSlugs.indexOf("aka-to-ao"));
   assert.equal(publishedSlugs.filter((slug) => slug === "website-renewal").length, 1);
