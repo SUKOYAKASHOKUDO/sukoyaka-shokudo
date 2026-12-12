@@ -74,7 +74,7 @@ export function NewsCarousel({ posts }: { posts: NewsCardPost[] }) {
       </div>
       {position.count > 1 && (
         <div className={styles.controls}>
-          <button type="button" onClick={() => move(position.page - 1)}
+          <button type="button" className={styles.prevArrow} onClick={() => move(position.page - 1)}
             disabled={position.page === 0} aria-label="前のお知らせを見る">←</button>
           <div className={styles.indicators} aria-label="お知らせの表示位置">
             {Array.from({ length: position.count }, (_, index) => (
@@ -83,7 +83,8 @@ export function NewsCarousel({ posts }: { posts: NewsCardPost[] }) {
                 aria-current={position.page === index ? "page" : undefined} />
             ))}
           </div>
-          <button type="button" onClick={() => move(position.page + 1)}
+          <span className={styles.pageCount} aria-live="polite">{position.page + 1} / {position.count}</span>
+          <button type="button" className={styles.nextArrow} onClick={() => move(position.page + 1)}
             disabled={position.page === position.count - 1} aria-label="次のお知らせを見る">→</button>
         </div>
       )}

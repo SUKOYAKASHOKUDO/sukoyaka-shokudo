@@ -29,7 +29,7 @@ test("drafts are excluded and later publications come first without mutating sou
   assert.deepEqual(posts.map((post) => post.slug), ["old", "draft", "new"]);
 });
 
-test("the website announcement stays pinned ahead of future articles and other articles keep their order", () => {
+test("the website announcement is unpinned and articles are newest first", () => {
   const announcement = newsPosts.find((post) => post.slug === "website-renewal");
   const book = newsPosts.find((post) => post.slug === "aka-to-ao");
   const posts = [
@@ -41,13 +41,13 @@ test("the website announcement stays pinned ahead of future articles and other a
     { ...book, slug: "older", publishedAt: "2026-01-01" },
   ];
   const originalOrder = posts.map((post) => post.slug);
-  assert.equal(announcement.pinned, true);
+  assert.ok(!announcement.pinned);
   assert.deepEqual(getPublishedNewsPosts(posts).map((post) => post.slug), [
-    "website-renewal", "future", "same-day-first", "same-day-second", "older",
+    "future", "same-day-first", "website-renewal", "same-day-second", "older",
   ]);
   assert.deepEqual(posts.map((post) => post.slug), originalOrder);
   const publishedSlugs = getPublishedNewsPosts().map((post) => post.slug);
-  assert.equal(publishedSlugs[0], "website-renewal");
+  assert.equal(publishedSlugs[0], "emilio-donation");
   assert.ok(publishedSlugs.indexOf("sapporo-kaisei-interview") > 0);
   assert.ok(publishedSlugs.indexOf("sapporo-kaisei-interview") < publishedSlugs.indexOf("aka-to-ao"));
   assert.equal(publishedSlugs.filter((slug) => slug === "website-renewal").length, 1);

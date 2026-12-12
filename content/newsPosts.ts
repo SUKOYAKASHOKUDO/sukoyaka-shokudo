@@ -15,6 +15,24 @@ export type NewsPost = {
 
 export const newsPosts: NewsPost[] = [
   {
+    "slug": "emilio-donation",
+    "title": "エミリオさんから、たくさんの絵本とおもちゃをご寄付いただきました。",
+    "category": "ご寄付・ご支援",
+    "summary": "エミリオさんがすこやか食堂にお越しくださり、たくさんの絵本やおもちゃをご寄付くださいました。子どもたちへの温かいご支援に、心より感謝申し上げます。",
+    "publishedAt": "2026-12-12",
+    "coverImage": "/images/news/emilio-donation-20261212.jpg",
+    "coverImageAlt": "エミリオさんからご寄付いただいた絵本とおもちゃ",
+    "body": "12月12日、エミリオさんがすこやか食堂にお越しくださり、たくさんの絵本やおもちゃをご寄付くださいました。\n\n大切にされてきた絵本やおもちゃが、今度はすこやか食堂に集う子どもたちのもとで、新たな思い出を紡いでいきます。\n\n子どもたちが絵本を通じて新しい世界に出会い、おもちゃを通じて楽しい時間を過ごせるよう、大切に活用させていただきます。\n\nエミリオさん、このたびは心温まるご寄付を本当にありがとうございました。\n\nまたお時間のあるときには、ぜひすこやか食堂へ遊びにいらしてください。\n\nこれからも、地域の皆さまとのつながりを大切にしながら、子どもたちが笑顔で過ごせる居場所づくりに取り組んでまいります。\n\n**すこやか食堂 スタッフ一同**",
+    "additionalImages": [
+      {
+        "src": "/images/news/emilio-donation-20261212.jpg",
+        "alt": "エミリオさんからご寄付いただいた絵本とおもちゃ",
+        "afterParagraph": 0
+      }
+    ],
+    "status": "published"
+  },
+  {
     "slug": "shirushi-ohagi-activity",
     "title": "しるし株式会社様が「おはぎ作り」の活動を紹介してくださいました",
     "category": "活動報告",
@@ -28,7 +46,6 @@ export const newsPosts: NewsPost[] = [
   },
   {
     "slug": "website-renewal",
-    "pinned": true,
     "title": "すこやか食堂のホームページを新しく公開しました。",
     "category": "お知らせ",
     "summary": "すこやか食堂のホームページを新しく公開しました。日々の活動や温かいご支援をお伝えしていきます。",
