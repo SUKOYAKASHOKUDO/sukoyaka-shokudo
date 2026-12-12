@@ -29,7 +29,7 @@
 .meta { display: flex; flex-wrap: wrap; gap: 6px 12px; color: #4c726d; font-size: 12px; line-height: 1.6; }
 .meta > span { font-weight: 700; }
 .cardContent .cardTitle { margin: 14px 0 12px; color: #315f5a; font-family: var(--storybook-round); font-size: 18px; font-weight: 800; line-height: 1.6; overflow-wrap: anywhere; }
-.summary { margin: 0 0 18px; font-size: 14px; line-height: 1.8; }
+.summary { margin: 0 0 18px; font-size: 14px; line-height: 1.8; white-space: pre-line; }
 .readMore { margin-top: auto; color: #3d706b; font-size: 14px; font-weight: 700; }
 .controls { display: flex; justify-content: center; align-items: center; gap: 16px; margin-top: 16px; }
 .controls > button { position: absolute; z-index: 2; top: calc((100% - 44px) / 2); transform: translateY(-50%); width: 44px; height: 44px; border: 1px solid #b7d4cd; border-radius: 50%; color: #315f5a; background: #fff; font-size: 22px; cursor: pointer; }
