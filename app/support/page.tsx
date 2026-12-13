@@ -109,9 +109,6 @@ export default function SupportPage() {
                   <li>使い捨て手袋（食品に触れてもよいもの）</li>
                   <li>ウェットティッシュ</li>
                 </ul>
-                <p>
-                  お持ち込みの前に、ページ下部の連絡先へ品名と数量をお知らせください。
-                </p>
               </article>
             </section>
 
