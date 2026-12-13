@@ -1404,6 +1404,19 @@ body::selection {
   box-shadow: 0 11px 24px rgba(31, 115, 124, 0.1);
 }
 
+/* One shared supplies card before the individual and organization cards. */
+.support-audience-grid.support-supplies {
+  grid-template-columns: minmax(0, 1fr);
+  margin: clamp(24px, 4vw, 50px) 0 0;
+}
+
+.support-supplies .button {
+  margin-top: 14px;
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+}
+
 .support-audience-grid article:nth-child(2) {
   background: linear-gradient(135deg, #fff3c7, #ffe49a);
 }
