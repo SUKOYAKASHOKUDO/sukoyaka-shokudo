@@ -92,6 +92,19 @@ export default function SupportPage() {
               </figure>
             </div>
 
+            <section
+              className="support-audience-grid support-supplies"
+              aria-labelledby="support-supplies-heading"
+            >
+              <article>
+                <p className="mashiro-kicker">SUPPLIES</p>
+                <h2 id="support-supplies-heading">いま食堂で必要なもの</h2>
+                <p>
+                  調理や片付けに使う消耗品のご寄付を募集しています。たとえば、キッチンペーパーやペーパータオルなど、1パックからでも助かります。お持ち込みの前に、ページ下部の連絡先へ品名と数量をお知らせください。
+                </p>
+              </article>
+            </section>
+
             <div className="support-audience-grid">
               <article>
                 <p className="mashiro-kicker">FOR INDIVIDUALS</p>
