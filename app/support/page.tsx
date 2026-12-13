@@ -50,6 +50,13 @@ export const metadata: Metadata = {
 };
 
 export default function SupportPage() {
+  const configuredLink = process.env.STRIPE_DONATION_PAYMENT_LINK?.trim() ?? "";
+  const cardDonationLink = /^https:\/\/buy\.stripe\.com\/[A-Za-z0-9]+$/.test(
+    configuredLink,
+  )
+    ? configuredLink
+    : null;
+
   return (
     <>
       <a className="skip-link" href="#main">
@@ -249,6 +256,24 @@ export default function SupportPage() {
                 </div>
               </dl>
             </section>
+            {cardDonationLink && (
+              <section
+                className="support-audience-grid support-supplies"
+                aria-labelledby="card-donation-heading"
+              >
+                <article>
+                  <p className="mashiro-kicker">CARD DONATION</p>
+                  <h2 id="card-donation-heading">クレジットカードでのご寄付</h2>
+                  <p>
+                    Stripeの決済画面で金額を入力し、1回ごとのご寄付ができます。
+                    ご寄付は、すこやか食堂の食材や備品、活動の運営に大切に使わせていただきます。
+                  </p>
+                  <a className="button" href={cardDonationLink}>
+                    クレジットカードで寄付する
+                  </a>
+                </article>
+              </section>
+            )}
           </div>
         </section>
 
