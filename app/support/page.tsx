@@ -99,9 +99,6 @@ export default function SupportPage() {
               <article>
                 <p className="mashiro-kicker">SUPPLIES</p>
                 <h2 id="support-supplies-heading">いま食堂で必要なもの</h2>
-                <p>
-                  調理や片付けに使う消耗品のご寄付を募集しています。1パックからでも助かります。
-                </p>
                 <ul className="mashiro-support-methods">
                   <li>キッチンペーパー・ペーパータオル</li>
                   <li>食品用ラップ</li>
