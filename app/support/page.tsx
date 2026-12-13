@@ -100,14 +100,8 @@ export default function SupportPage() {
                 <p className="mashiro-kicker">SUPPLIES</p>
                 <h2 id="support-supplies-heading">いま食堂で必要なもの</h2>
                 <p>
-                  調理や片付けに使う消耗品のご寄付を募集しています。たとえば、キッチンペーパーやペーパータオルなど、1パックからでも助かります。お持ち込みの前に、品名と数量をお知らせください。
+                  調理や片付けに使う消耗品のご寄付を募集しています。たとえば、キッチンペーパーやペーパータオルなど、1パックからでも助かります。お持ち込みの前に、ページ下部の連絡先へ品名と数量をお知らせください。
                 </p>
-                <a
-                  className="button"
-                  href={`mailto:${site.email}?subject=${encodeURIComponent("備品の寄付について")}`}
-                >
-                  備品の寄付をメールで相談する
-                </a>
               </article>
             </section>
 

@@ -1410,13 +1410,6 @@ body::selection {
   margin: clamp(24px, 4vw, 50px) 0 0;
 }
 
-.support-supplies .button {
-  margin-top: 14px;
-  max-width: 100%;
-  white-space: normal;
-  text-align: center;
-}
-
 .support-audience-grid article:nth-child(2) {
   background: linear-gradient(135deg, #fff3c7, #ffe49a);
 }
