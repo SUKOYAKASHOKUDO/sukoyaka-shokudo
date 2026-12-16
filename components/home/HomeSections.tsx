@@ -32,7 +32,7 @@ export function HomeMessage() {
   return <section id="about" className={`${styles.section} ${styles.message}`} aria-labelledby="home-message-title"><div className={`${styles.container} ${styles.messageLayout}`}>
     <div className={styles.messageIndex}><span>OUR MESSAGE</span></div>
     <article className={styles.statement}>
-      <p className={styles.opening}>私たちは、札幌市中央区で地域の子どもたちに食事を届ける活動をしています。地域の皆さまと力を合わせながら、子どもたちの食事と、安心して過ごせる居場所を支えています。</p><h2 id="home-message-title">食事は、おいしく楽しいものです。</h2>
+      <p className={styles.opening}>私たちは、札幌市中央区で地域の子どもたちに食事を届ける活動をしています。<br />地域の皆さまと力を合わせながら、子どもたちの食事と、安心して過ごせる居場所を支えています。</p><h2 id="home-message-title">食事は、おいしく楽しいものです。</h2>
       <p>温かいごはんを囲む時間は、おなかを満たすだけでなく、心を少しほっとさせてくれる時間でもあります。</p>
       {legacyAbout.opening.slice(1).map((paragraph, index) => {
         const separator = index === 0 ? "日。" : "いく。";
