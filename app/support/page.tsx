@@ -12,33 +12,8 @@ import {
   supportBankAccount,
 } from "../../content/siteContent";
 import { legacySupport } from "../../content/legacyContent";
-
-const volunteerMethods = [
-  {
-    key: "cooking",
-    symbol: "🍳",
-    title: "調理をお手伝い",
-    description: "盛り付けや簡単な調理をお手伝いします。",
-  },
-  {
-    key: "dining-room",
-    symbol: "🍚",
-    title: "食堂をお手伝い",
-    description: "配膳や受付、テーブル準備をお手伝いします。",
-  },
-  {
-    key: "venue",
-    symbol: "🧹",
-    title: "会場をお手伝い",
-    description: "開催前の準備や片付け、清掃をお手伝いします。",
-  },
-  {
-    key: "skills",
-    symbol: "🤝",
-    title: "得意なことで参加",
-    description: "写真や広報など、得意なことを活かせます。",
-  },
-] as const;
+import { volunteerRecruitment } from "../../content/volunteerRecruitment";
+import styles from "./volunteerRecruitment.module.css";
 
 export const metadata: Metadata = {
   title: "すこやか食堂を応援する｜ご支援の案内",
@@ -116,46 +91,28 @@ export default function SupportPage() {
               </article>
             </section>
 
-            <div className="support-audience-grid">
-              <article>
-                <p className="mashiro-kicker">FOR INDIVIDUALS</p>
-                <h2>個人の方へ</h2>
-                <p>
-                  食材や物品の提供、ボランティア、寄付金など、できる形でのご支援をご相談いただけます。
-                </p>
-              </article>
-              <article>
-                <p className="mashiro-kicker">FOR ORGANIZATIONS</p>
-                <h2>企業・団体の皆さまへ</h2>
-                <p>
-                  食材・物品の提供、団体でのボランティア、寄付金、協賛について、内容と日程を個別に確認します。
-                </p>
-              </article>
-            </div>
-
-            <div className="support-method-heading">
-              <p className="mashiro-kicker">HOW TO SUPPORT</p>
-              <h2>ボランティア等でできること</h2>
-            </div>
-            <div className="support-detail-grid support-volunteer-grid">
-              {volunteerMethods.map((method) => (
-                <article
-                  className={`support-volunteer-card support-volunteer-card--${method.key}`}
-                  key={method.title}
-                >
-                  <span className="support-volunteer-icon" aria-hidden="true">
-                    {method.symbol}
-                  </span>
-                  <div>
-                    <h2>{method.title}</h2>
-                    <p>{method.description}</p>
-                  </div>
-                  <span className="support-volunteer-spark" aria-hidden="true">
-                    ✦
-                  </span>
-                </article>
-              ))}
-            </div>
+            <section className={styles.recruitment} aria-labelledby="volunteer-recruitment-heading">
+              <h2 id="volunteer-recruitment-heading">{volunteerRecruitment.heading}</h2>
+              <p><strong>{volunteerRecruitment.lead}</strong></p>
+              <p>{volunteerRecruitment.guide}</p>
+              <div className={styles.roles}>
+                {volunteerRecruitment.roles.map((role) => (
+                  <details key={role.title} className={styles.role}>
+                    <summary>{role.title}</summary>
+                    <div className={styles.description}>
+                      {role.paragraphs.map((paragraph) => (
+                        <p key={paragraph}>{paragraph}</p>
+                      ))}
+                    </div>
+                  </details>
+                ))}
+              </div>
+              <p className={styles.contact}>
+                <a className="button" href={volunteerRecruitment.contactHref}>
+                  {volunteerRecruitment.contactLabel}
+                </a>
+              </p>
+            </section>
 
             <div className="support-process">
               <div>
