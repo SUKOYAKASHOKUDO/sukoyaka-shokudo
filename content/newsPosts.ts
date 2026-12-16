@@ -9,7 +9,7 @@ export type NewsPost = {
   coverImage?: string;
   coverImageAlt?: string;
   body: string;
-  additionalImages: { src: string; alt: string; afterParagraph: number }[];
+  additionalImages: { src: string; alt: string; afterParagraph: number; width?: number; height?: number }[];
   status: "draft" | "published";
 };
 
@@ -28,11 +28,15 @@ export const newsPosts: NewsPost[] = [
         src: "/images/news/christmas-card-olive-front-20261216.jpg",
         alt: "クリスマスカードの表面。「きみへおくる 小さなオリーブ」と描かれた、赤いリボンのカード",
         afterParagraph: 1,
+        width: 1240,
+        height: 1748,
       },
       {
         src: "/images/news/christmas-card-olive-back-20261216.jpg",
         alt: "クリスマスカードの裏面。希望するお子さんへのオリーブの苗木のプレゼントと、育てる楽しさを伝えるご案内",
         afterParagraph: 4,
+        width: 1748,
+        height: 1240,
       },
     ],
     status: "published",
