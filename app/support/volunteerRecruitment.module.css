@@ -1,0 +1,45 @@
+.recruitment {
+  max-width: 980px;
+  margin: clamp(40px, 6vw, 64px) auto;
+  color: var(--storybook-teal-deep, #315f5a);
+  font-size: 17px;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.recruitment h2 {
+  margin: 0 0 28px;
+  font-family: var(--storybook-round);
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 900;
+  line-height: 1.5;
+  text-align: center;
+}
+.recruitment > p { margin: 0 0 20px; }
+.roles { display: grid; gap: 12px; margin-top: 28px; }
+.role {
+  border: 2px solid #d7e9e1;
+  border-radius: 18px;
+  background: #f2faf6;
+  overflow: hidden;
+}
+.role[open] { background: #fffef9; }
+.role summary {
+  padding: 18px 22px;
+  font-family: var(--storybook-round);
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.6;
+  cursor: pointer;
+}
+.role summary::marker { color: #467a75; }
+.role summary:focus-visible { outline: 3px solid #df974b; outline-offset: -4px; }
+.description { padding: 0 22px 22px; }
+.description p { margin: 0; }
+.description p + p { margin-top: 18px; }
+.recruitment > .contact { margin: 28px 0 0; text-align: center; }
+.contact a { max-width: 100%; white-space: normal; }
+@media (max-width: 560px) {
+  .recruitment { font-size: 16px; }
+  .role summary { padding: 16px; font-size: 17px; }
+  .description { padding: 0 16px 18px; }
+}
