@@ -80,6 +80,22 @@
       "format": "webp",
       "width": 1216,
       "height": 1294
+    },
+    {
+      "path": "/images/news/christmas-card-olive-front-20261216.jpg",
+      "sha256": "55facd1bc9e907acbadbdfadb9f20e8ba17fc89c789829712a6ad6e7ae081d2a",
+      "bytes": 388676,
+      "format": "jpeg",
+      "width": 1240,
+      "height": 1748
+    },
+    {
+      "path": "/images/news/christmas-card-olive-back-20261216.jpg",
+      "sha256": "4fc9d2e6fc668b3e408da2e17661e35c5154f6c3dbaad5332bba2eedc3138834",
+      "bytes": 371685,
+      "format": "jpeg",
+      "width": 1748,
+      "height": 1240
     }
   ]
 }
