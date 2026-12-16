@@ -38,10 +38,12 @@ export default async function NewsArticlePage({ params }: NewsPageProps) {
   const renderPhotos = (index: number) => {
     const photos = post.additionalImages.filter((photo) => photo.afterParagraph === index);
     const figures = photos.map((photo) => (
-      <figure key={photo.src} className={styles.figure}>
-        <div className={styles.photoFrame}>
+      <figure key={photo.src} className={styles.figure}
+        style={photo.width && photo.height && photo.width > photo.height ? { width: "100%" } : undefined}>
+        <div className={styles.photoFrame}
+          style={photo.width && photo.height ? { aspectRatio: `${photo.width} / ${photo.height}` } : undefined}>
           <Image src={photo.src} alt={photo.alt} fill unoptimized
-            sizes={photos.length > 1 ? "(max-width: 560px) calc((100vw - 48px) / 2), (max-width: 840px) calc((100vw - 60px) / 2), 390px" : "(max-width: 560px) calc(100vw - 28px), 520px"} />
+            sizes={photos.length > 1 ? "(max-width: 560px) calc((100vw - 48px) / 2), (max-width: 840px) calc((100vw - 60px) / 2), 390px" : photo.width && photo.height && photo.width > photo.height ? "(max-width: 840px) calc(100vw - 28px), 800px" : "(max-width: 560px) calc(100vw - 28px), 520px"} />
         </div>
       </figure>
     ));
