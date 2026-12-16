@@ -206,7 +206,7 @@
   .movieMessage .mobileBreak { display: initial; }
   .messageIndex { display: none; }
   .statement, .contact { padding: 24px; }
-  .statement .opening { font-size: clamp(19px,2vw,28px); line-height: 1.2; }
+  .statement .opening { font-size: clamp(19px,2vw,28px); line-height: 1.8; }
   .photos { grid-template-columns: 1fr; }
   .questionLayout h2, .access h2 { font-size: 34px; }
   .questionList summary { grid-template-columns: 34px 1fr; padding-right: 0; font-size: 14px; }
