@@ -82,7 +82,7 @@ export default function SupportPage() {
                 <p className="mashiro-kicker">SUPPLIES</p>
                 <h2 id="support-supplies-heading">いま食堂で必要なもの</h2>
                 <ul className="mashiro-support-methods">
-                  <li>置き配ポスト（食材・物品の受け取り用）</li>
+                  <li>置き配ポスト（物品の受け取り用）</li>
                   <li>キッチンペーパー・ペーパータオル</li>
                   <li>食品用ラップ</li>
                   <li>ゴミ袋</li>
